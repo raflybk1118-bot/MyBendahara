@@ -1,0 +1,30 @@
+MyBendahara
+Copyright © 2026 Muhammad Rafly Novryandry (NPM 22010139)
+Program Studi Informatika, Fakultas Ilmu Komputer
+Universitas Dehasen Bengkulu
+
+Aplikasi ini merupakan karya Tugas Akhir berjudul:
+"MyBendahara: Aplikasi Android Manajemen Stok dan Pembukuan Toko
+Berbasis Flutter Menggunakan Algoritma Levenshtein Distance untuk
+Pencarian Data Barang".
+
+Seluruh hak cipta atas aplikasi ini, termasuk kode sumber, desain
+antarmuka (UI/UX), dokumentasi, dan aset pendukungnya, dipegang oleh
+Muhammad Rafly Novryandry dan dilindungi undang-undang.
+
+Aplikasi hanya boleh digunakan untuk keperluan pribadi, operasional
+toko pengguna, pembelajaran, dan keperluan akademik non-komersial.
+Dilarang mendistribusikan, menjual, menyewakan, atau memperbanyak
+aplikasi dan kode sumber ini, sebagian maupun seluruhnya, untuk
+tujuan komersial tanpa izin tertulis dari pemilik hak cipta.
+
+APLIKASI INI DISEDIAKAN "SEBAGAIMANA ADANYA" TANPA JAMINAN APA PUN.
+Pemilik hak cipta tidak bertanggung jawab atas kerusakan atau
+kehilangan data yang timbul dari penggunaan aplikasi ini.
+
+---
+Third-party components bundled with this application remain the
+property of their respective owners and are used under their own
+licenses (Flutter & Dart SDK — Google, sqflite, path_provider,
+shared_preferences, intl, image_picker, and other packages listed in
+pubspec.yaml).

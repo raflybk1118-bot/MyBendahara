@@ -1,0 +1,29 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+// Paksa compileSdk 37 untuk SEMUA modul (aplikasi + plugin seperti image_picker_android).
+// flutter_plugin_android_lifecycle menuntut compile terhadap API 37+, dan nilai ini
+// WAJIB ditetapkan juga untuk modul plugin, bukan hanya di android/app/build.gradle.
+subprojects {
+    afterEvaluate { project ->
+        if (project.hasProperty("android")) {
+            project.android.compileSdkVersion(37)
+        }
+    }
+}
+
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
